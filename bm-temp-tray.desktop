@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=BM Temperature Tray
+Name[ru]=Температура BM
+Comment=BM1707 temperature tray monitor
+Comment[ru]=Монитор температуры BM1707 в системном трее
+Exec=bm-temp-tray
+Icon=temperature-symbolic
+Terminal=false
+Categories=Utility;Monitor;
+StartupNotify=false
