@@ -13,10 +13,14 @@ python3 bm_temp_tray.py
 
 The app stores settings in `~/.config/bm-temp-tray/config.json`.
 
-Default sensors:
+Initial sensors:
 
 - `c000002a8c5d428`
 - `65000004b5f60a28`
+
+These IDs are only a first-run seed. Use `Scan` in the settings window or
+`Обновить список датчиков` in the tray menu to replace the list with sensors
+currently found on the 1-Wire bus.
 
 ## Install For Current User
 

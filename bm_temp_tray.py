@@ -684,6 +684,10 @@ class BmTempTrayApp:
         refresh.connect("activate", lambda *_: self.poll_now())
         self.menu.append(refresh)
 
+        scan = Gtk.MenuItem(label="Обновить список датчиков")
+        scan.connect("activate", lambda *_: self.scan_sensors())
+        self.menu.append(scan)
+
         self.menu.append(Gtk.SeparatorMenuItem())
         quit_item = Gtk.MenuItem(label="Выход")
         quit_item.connect("activate", lambda *_: Gtk.main_quit())
@@ -720,6 +724,11 @@ class BmTempTrayApp:
         refresh.connect("activate", lambda *_: self.poll_now())
         actions.add_action(refresh)
         commands_menu.append("Обновить сейчас", "indicator.refresh")
+
+        scan = Gio.SimpleAction.new("scan", None)
+        scan.connect("activate", lambda *_: self.scan_sensors())
+        actions.add_action(scan)
+        commands_menu.append("Обновить список датчиков", "indicator.scan")
         menu.append_section(None, commands_menu)
 
         exit_menu = Gio.Menu()
